@@ -1,0 +1,22 @@
+img{
+    width: 70%;
+}
+figure{
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+button{
+    border: none;
+    width: 100px;
+    height: 50 px;
+    background-color: aquamarine;
+}
+p{
+    text-align: center;
+}
+p1{
+    font-size: 22px;
+}
+
